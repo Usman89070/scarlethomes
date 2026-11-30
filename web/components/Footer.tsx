@@ -87,7 +87,7 @@ export default function Footer() {
                   <path d="M12 22s-8-6.5-8-13a8 8 0 0 1 16 0c0 6.5-8 13-8 13z" />
                   <circle cx="12" cy="9" r="3" />
                 </svg>
-                <span>43A Florence Street,<br />Hornsby NSW 2077</span>
+                <span>1B, 43A Florence Street,<br />Hornsby NSW 2077</span>
               </li>
             </ul>
           </div>

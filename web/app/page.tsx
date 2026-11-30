@@ -769,7 +769,7 @@ export default function HomePage() {
                 <circle cx="12" cy="9" r="3" />
               </svg>
             </i>
-            <div><b>Scarlet Homes, Hornsby</b><small>43A Florence Street, Hornsby NSW 2077</small></div>
+            <div><b>Scarlet Homes, Hornsby</b><small>1B, 43A Florence Street, Hornsby NSW 2077</small></div>
           </div>
         </div>
         {"\n "}

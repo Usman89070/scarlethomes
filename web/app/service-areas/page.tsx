@@ -92,13 +92,13 @@ export default function ServiceAreasPage() {
           <span className="sh-sp2">
             <Img src="/images/scarlet-homes-in-feature-4.jpg" alt="Interior of a home built by Scarlet Homes" loading="lazy" />
           </span>
-          <span className="tag">43A Florence St, Hornsby</span>
+          <span className="tag">1B, 43A Florence St, Hornsby</span>
         </div>
         <div className="sh-sp-txt">
           <span className="sh-eye rv">Based in Hornsby</span>
           <h2 className="rv d1">{"One Local Team, "}<em>All of Sydney</em></h2>
           <p className="rv d1">
-            Our office is at 43A Florence Street, Hornsby. From here, our directors work with homeowners right across Greater Sydney.
+            Our office is at 1B, 43A Florence Street, Hornsby. From here, our directors work with homeowners right across Greater Sydney.
           </p>
           <p className="rv d2">
             Not sure if we build in your suburb? Give us a call and we will let you know straight away.

@@ -33,7 +33,7 @@ export default function Header() {
                   <path d="M12 22s-8-6.5-8-13a8 8 0 0 1 16 0c0 6.5-8 13-8 13z" />
                   <circle cx="12" cy="9" r="3" />
                 </svg>
-                43A Florence Street, Hornsby NSW 2077
+                1B, 43A Florence Street, Hornsby NSW 2077
               </span>
               <a href="mailto:info@scarlethomes.com.au">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
@@ -231,7 +231,7 @@ export default function Header() {
           </svg>
           {" Call 1800 727 538"}
         </a>
-        <div className="ct">43A Florence Street, Hornsby NSW 2077<br />info@scarlethomes.com.au</div>
+        <div className="ct">1B, 43A Florence Street, Hornsby NSW 2077<br />info@scarlethomes.com.au</div>
       </div>
     </>
   );

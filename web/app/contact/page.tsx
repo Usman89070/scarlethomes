@@ -70,7 +70,7 @@ export default function ContactPage() {
                   <circle cx="12" cy="9" r="3" />
                 </svg>
               </i>
-              <div><small>Office</small><b>43A Florence Street, Hornsby NSW 2077</b></div>
+              <div><small>Office</small><b>1B, 43A Florence Street, Hornsby NSW 2077</b></div>
             </a>
           </div>
         </div>
@@ -170,7 +170,7 @@ export default function ContactPage() {
       <section className="sh-sec" style={{ padding: "110px 0" }}>
       <div className="sh-wrap">
         <div className="sh-wide-map">
-          <iframe src="https://maps.google.com/maps?q=Scarlet%20Homes%2C%2043A%20Florence%20Street%2C%20Hornsby%20NSW%202077&t=k&z=16&output=embed" loading="lazy" title="Scarlet Homes office, 43A Florence Street, Hornsby" referrerPolicy="no-referrer-when-downgrade" />
+          <iframe src="https://maps.google.com/maps?q=Scarlet%20Homes%2C%2043A%20Florence%20Street%2C%20Hornsby%20NSW%202077&t=k&z=16&output=embed" loading="lazy" title="Scarlet Homes office, 1B, 43A Florence Street, Hornsby" referrerPolicy="no-referrer-when-downgrade" />
         </div>
       </div>
     </section>

@@ -53,7 +53,7 @@ export default function HomeBuildersHornsbyPage() {
           <span className="sh-eye rv">Your Local Builder</span>
           <h2 className="rv d1">{"Building in Hornsby, "}<em>From Hornsby</em></h2>
           <p className="rv d1">
-            Scarlet Homes is based at 43A Florence Street, Hornsby. Our directors can meet you on your block quickly, visit your site often and stay close to your build from start to finish.
+            Scarlet Homes is based at 1B, 43A Florence Street, Hornsby. Our directors can meet you on your block quickly, visit your site often and stay close to your build from start to finish.
           </p>
           <p className="rv d2">
             From established streets in Waitara and Normanhurst to larger blocks around Pennant Hills and Cherrybrook, we design homes around the site, the street and the way your family lives.
@@ -364,7 +364,7 @@ export default function HomeBuildersHornsbyPage() {
           <details className="rv" open>
             <summary>Do you build in Hornsby and the Upper North Shore?<i /></summary>
             <p>
-              Yes. Our office is at 43A Florence Street, Hornsby, and we build throughout Hornsby, the Upper North Shore and the Northern Suburbs.
+              Yes. Our office is at 1B, 43A Florence Street, Hornsby, and we build throughout Hornsby, the Upper North Shore and the Northern Suburbs.
             </p>
           </details>
           <details className="rv">

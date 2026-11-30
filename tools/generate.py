@@ -28,7 +28,11 @@ def route(slug):
 def h8(s):
     return hashlib.md5(s.encode()).hexdigest()[:8]
 
+ADDRESS_FROM, ADDRESS_TO = '43A Florence St', '1B, 43A Florence St'  # client update after the reference capture
+
 def write(rel, text):
+    if rel.endswith(('.tsx', '.json')):
+        text = re.sub(r'(?<!1B, )' + re.escape(ADDRESS_FROM), ADDRESS_TO, text)
     p = os.path.join(WEB, rel)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, 'w', encoding='utf-8') as f:

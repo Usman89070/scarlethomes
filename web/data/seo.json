@@ -21,7 +21,7 @@
             ],
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "43A Florence Street",
+              "streetAddress": "1B, 43A Florence Street",
               "postalCode": "2077",
               "addressLocality": "Hornsby",
               "addressRegion": "NSW",
@@ -167,7 +167,7 @@
               "telephone": "1800 727 538",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "43A Florence Street",
+                "streetAddress": "1B, 43A Florence Street",
                 "addressLocality": "Hornsby",
                 "addressRegion": "NSW",
                 "postalCode": "2077",
@@ -260,7 +260,7 @@
               "telephone": "1800 727 538",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "43A Florence Street",
+                "streetAddress": "1B, 43A Florence Street",
                 "addressLocality": "Hornsby",
                 "addressRegion": "NSW",
                 "postalCode": "2077",
@@ -353,7 +353,7 @@
               "telephone": "1800 727 538",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "43A Florence Street",
+                "streetAddress": "1B, 43A Florence Street",
                 "addressLocality": "Hornsby",
                 "addressRegion": "NSW",
                 "postalCode": "2077",
@@ -438,7 +438,7 @@
               "telephone": "1800 727 538",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "43A Florence Street",
+                "streetAddress": "1B, 43A Florence Street",
                 "addressLocality": "Hornsby",
                 "addressRegion": "NSW",
                 "postalCode": "2077",
@@ -511,7 +511,7 @@
   },
   "/contact/": {
     "title": "Contact Scarlet Homes | Free Consultation Sydney",
-    "description": "Book a free consultation with Scarlet Homes. Call 1800 727 538, email info@scarlethomes.com.au or visit us at 43A Florence Street, Hornsby NSW.",
+    "description": "Book a free consultation with Scarlet Homes. Call 1800 727 538, email info@scarlethomes.com.au or visit us at 1B, 43A Florence Street, Hornsby NSW.",
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -569,7 +569,7 @@
             "email": "info@scarlethomes.com.au",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "43A Florence Street",
+              "streetAddress": "1B, 43A Florence Street",
               "addressLocality": "Hornsby",
               "addressRegion": "NSW",
               "postalCode": "2077",
@@ -593,7 +593,7 @@
   },
   "/home-builders-hornsby/": {
     "title": "Home Builders Hornsby | Custom Homes & Duplexes | Scarlet Homes",
-    "description": "Local Hornsby home builder at 43A Florence St. Custom homes, duplexes, knockdown rebuilds and granny flats across the Upper North Shore. Call 1800 727 538.",
+    "description": "Local Hornsby home builder at 1B, 43A Florence St. Custom homes, duplexes, knockdown rebuilds and granny flats across the Upper North Shore. Call 1800 727 538.",
     "jsonld": [
       {
         "@context": "https://schema.org",
@@ -628,7 +628,7 @@
             "email": "info@scarlethomes.com.au",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "43A Florence Street",
+              "streetAddress": "1B, 43A Florence Street",
               "addressLocality": "Hornsby",
               "addressRegion": "NSW",
               "postalCode": "2077",
@@ -648,7 +648,7 @@
                 "name": "Do you build in Hornsby and the Upper North Shore?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Our office is at 43A Florence Street, Hornsby, and we build throughout Hornsby, the Upper North Shore and the Northern Suburbs."
+                  "text": "Yes. Our office is at 1B, 43A Florence Street, Hornsby, and we build throughout Hornsby, the Upper North Shore and the Northern Suburbs."
                 }
               },
               {
@@ -719,7 +719,7 @@
             "email": "info@scarlethomes.com.au",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "43A Florence Street",
+              "streetAddress": "1B, 43A Florence Street",
               "addressLocality": "Hornsby",
               "addressRegion": "NSW",
               "postalCode": "2077",
@@ -809,7 +809,7 @@
             "email": "info@scarlethomes.com.au",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "43A Florence Street",
+              "streetAddress": "1B, 43A Florence Street",
               "addressLocality": "Hornsby",
               "addressRegion": "NSW",
               "postalCode": "2077",
@@ -899,7 +899,7 @@
             "email": "info@scarlethomes.com.au",
             "address": {
               "@type": "PostalAddress",
-              "streetAddress": "43A Florence Street",
+              "streetAddress": "1B, 43A Florence Street",
               "addressLocality": "Hornsby",
               "addressRegion": "NSW",
               "postalCode": "2077",
