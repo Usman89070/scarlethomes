@@ -443,6 +443,10 @@ for slug in PAGES:
 def comp_name(slug):
     return ''.join(p.capitalize() for p in re.split(r'[-]', 'home' if slug == 'index' else slug)) + 'Page'
 
+CONTENT_OVERRIDES = {
+    'contact': [('href="tel:0434073827"', 'href="tel:0466349229"'), ('<b>0434 073 827</b>', '<b>0466 349 229</b>')],
+}
+
 page_scripts = {}
 for slug in PAGES:
     top = dom[slug]['top']
@@ -484,6 +488,10 @@ for slug in PAGES:
     if scripts:
         tsx += '      <PageScripts page=%s />\n' % js(slug)
     tsx += '    </>\n  );\n}\n'
+    # client-requested content changes after the reference was captured
+    for old, new in CONTENT_OVERRIDES.get(slug, []):
+        assert old in tsx, (slug, old)
+        tsx = tsx.replace(old, new)
     write('app/page.tsx' if slug == 'index' else 'app/%s/page.tsx' % slug, tsx)
 
 write('data/seo.json', json.dumps(seo_out, indent=2, ensure_ascii=False) + '\n')

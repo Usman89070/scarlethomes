@@ -51,11 +51,11 @@ export default function ContactPage() {
               </i>
               <div><small>Call us</small><b>1800 727 538</b></div>
             </a>
-            <a className="sh-cc rv" href="tel:0434073827">
+            <a className="sh-cc rv" href="tel:0466349229">
               <i>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="6" y="2" width="12" height="20" rx="2" /><path d="M11 18h2" /></svg>
               </i>
-              <div><small>Mobile</small><b>0434 073 827</b></div>
+              <div><small>Mobile</small><b>0466 349 229</b></div>
             </a>
             <a className="sh-cc rv" href="mailto:info@scarlethomes.com.au">
               <i>
