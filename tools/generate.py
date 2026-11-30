@@ -448,7 +448,20 @@ def comp_name(slug):
     return ''.join(p.capitalize() for p in re.split(r'[-]', 'home' if slug == 'index' else slug)) + 'Page'
 
 CONTENT_OVERRIDES = {
-    'contact': [('href="tel:0434073827"', 'href="tel:0466349229"'), ('<b>0434 073 827</b>', '<b>0466 349 229</b>')],
+    # live site (Nov 2026): Mobile card shows two numbers, each its own tel: link
+    'contact': [(
+        """<a className="sh-cc rv" href="tel:0434073827">
+              <i>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="6" y="2" width="12" height="20" rx="2" /><path d="M11 18h2" /></svg>
+              </i>
+              <div><small>Mobile</small><b>0434 073 827</b></div>
+            </a>""",
+        """<div className="sh-cc rv">
+              <i>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="6" y="2" width="12" height="20" rx="2" /><path d="M11 18h2" /></svg>
+              </i>
+              <div><small>Mobile</small><b><a href="tel:0434073827" style={{ color: "inherit", textDecoration: "none" }}>0434 073 827</a><br /><a href="tel:0466349229" style={{ color: "inherit", textDecoration: "none" }}>0466 349 229</a></b></div>
+            </div>""")],
 }
 
 page_scripts = {}
